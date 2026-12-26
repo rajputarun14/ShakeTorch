@@ -1,0 +1,6 @@
+{
+  "name": "ChopTorch",
+  "description": "Offline double-chop gesture flashlight utility with intelligent motion detection, pocket protection, haptic feedback, and live sensor diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
